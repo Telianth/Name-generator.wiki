@@ -1,0 +1,1 @@
+This is a simple tool for churning out random names I want to create to ease my way for choosing names for different characters in my Pathfinder/DnD games. There are a lot like it around the internet but this one is mine and as crude as it is, I want to refine it as much as possible while learning a bunch of new things about JavaScript in the process. :) 
